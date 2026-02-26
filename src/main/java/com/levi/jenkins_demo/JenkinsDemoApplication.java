@@ -9,8 +9,4 @@ public class JenkinsDemoApplication {
     public static void main(String[] args) {
         SpringApplication.run(JenkinsDemoApplication.class, args);
     }
-
-    public String hello() {
-    	return "Hello World!";
-    }
 }
